@@ -1,0 +1,20 @@
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+node_modules/
+# Sensitive research artifacts
+data/raw/
+data/private/
+browser-profiles/
+logs/
+*.sqlite
+*.db
+*.har
+*.pcap
+.DS_Store
